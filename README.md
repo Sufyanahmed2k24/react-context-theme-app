@@ -1,16 +1,43 @@
-# React + Vite
+# React Tailwind Theme Toggle
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This project is a Dark and Light mode toggle application built using React and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
+- Dark mode toggle
+- Light mode toggle
+- React Context API for theme management
+- Tailwind CSS dark mode classes
+- Responsive UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React.js
+- Tailwind CSS
+- Context API
+- Vite
 
-## React Compiler
+## How It Works
+The theme state is managed using React Context API.
+When the user changes the toggle button, the theme state updates and the dark class is added/removed from the HTML element.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Installation
 
-## Expanding the ESLint configuration
+npm install
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Project
+
+npm run dev
+
+## Project Structure
+
+src/
+ ├── components/
+ │    ├── Card.jsx
+ │    └── ThemeBtn.jsx
+ ├── contexts/
+ │    └── theme.js
+ ├── App.jsx
+ └── main.jsx
+
+## Author
+Sufyan Ahmed
